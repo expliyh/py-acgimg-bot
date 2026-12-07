@@ -421,14 +421,14 @@ files = [
 
 [[package]]
 name = "b2sdk"
-version = "2.13.5"
+version = "2.13.6"
 description = "Backblaze B2 SDK"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "b2sdk-2.13.5-py3-none-any.whl", hash = "sha256:589124c52eea92ff69930d1539d5a2fe041c62a1146cf0dd7a1d1d8cb0d70868"},
-    {file = "b2sdk-2.13.5.tar.gz", hash = "sha256:584a5746be087476fd6106cc7635c2da032d484b73634f7e6afc5758f25c2b5b"},
+    {file = "b2sdk-2.13.6-py3-none-any.whl", hash = "sha256:a2f98132a22024bda8cb928fb181487ca0bf94e68d23af8c475c9e9bcb145e44"},
+    {file = "b2sdk-2.13.6.tar.gz", hash = "sha256:e355f8b32a8c64ceda42fb251b94ee3a1f0d3c4d2732df54782fadbe408e4e04"},
 ]
 
 [package.dependencies]
@@ -2696,4 +2696,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "9c99ba01b7303026d2c47b4ff53bc26ab170f0a974ca10ec968663639178566f"
+content-hash = "209a958721e1372c95ba132e87c797c45259e87cbd4826b6fd53bd9820b7ba95"
