@@ -2,7 +2,7 @@ fastapi~=0.165.1
 uvicorn==0.55.0
 python-telegram-bot[all]==22.8
 sqlalchemy[asyncio]==2.1.9
-asyncmy==0.2.18
+asyncmy==0.3.0
 mariadb==1.1.15
 python-dotenv>=1.2.4,<2.0.0
 aiosqlite==0.22.1
