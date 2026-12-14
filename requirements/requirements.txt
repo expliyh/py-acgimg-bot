@@ -1,5 +1,5 @@
 fastapi~=0.167.0
-uvicorn==0.55.0
+uvicorn==0.56.0
 python-telegram-bot[all]==22.8
 sqlalchemy[asyncio]==2.1.9
 asyncmy==0.3.0
