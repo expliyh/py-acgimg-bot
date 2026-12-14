@@ -11,7 +11,7 @@ python = "^3.13"
 fastapi = "0.167.0"
 uvicorn = "0.55.0"
 python-telegram-bot = {extras = ["all"], version = "22.8"}
-sqlalchemy = {extras = ["asyncio"], version = "2.1.9"}
+sqlalchemy = {extras = ["asyncio"], version = "2.1.10"}
 asyncmy = "0.3.0"
 mariadb = "1.1.15"
 python-dotenv = "^1.0.0"
