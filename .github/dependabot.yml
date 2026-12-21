@@ -39,6 +39,10 @@ updates:
     open-pull-requests-limit: 10
     commit-message:
       prefix: "deps(npm)"
+    ignore:
+      # vue-tsc 依赖 TypeScript 的 JS API（./lib/tsc），暂不兼容 TypeScript 7
+      - dependency-name: "typescript"
+        versions: [">=7.0.0"]
 
   # GitHub Actions 工作流依赖
   - package-ecosystem: "github-actions"
