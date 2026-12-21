@@ -2095,14 +2095,14 @@ webhooks = ["tornado (>=6.5,<7.0)"]
 
 [[package]]
 name = "redis"
-version = "8.2.0"
+version = "8.2.1"
 description = "Python client for Redis database and key-value store"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "redis-8.2.0-py3-none-any.whl", hash = "sha256:4ff649f10fae5e7e97798fb2a84e84a0a66e98310d75cad2b5a572ce0f9f15a7"},
-    {file = "redis-8.2.0.tar.gz", hash = "sha256:58b1493d83ba8f0e3ffe6bd781194ca5c01c91267ae03d29c1087b0b3c7d79c9"},
+    {file = "redis-8.2.1-py3-none-any.whl", hash = "sha256:950fa56fe0e16d12f82ab793875f7516dcb3d0d42151accbdfed5a8775c971b1"},
+    {file = "redis-8.2.1.tar.gz", hash = "sha256:5006c60d5f9d2e907cd8e6c6c86353cac4e98373a3325f12bbfca8d160c5f9c7"},
 ]
 
 [package.extras]
@@ -2734,4 +2734,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "42043980a82b14098fb9069ab972c3886534dd4afb0d4696a3e12303e3dd1b91"
+content-hash = "eb2466aea31974a73108a3959a4ae6196b936aa02d9c1782bc5baf43ce6f6558"
