@@ -15,5 +15,5 @@ pillow==13.0.0
 pixivpy3==3.7.5
 b2sdk==2.13.6
 redis==8.2.1
-regex>=2026.12.10
+regex>=2026.12.23
 tzdata>=2026.6
